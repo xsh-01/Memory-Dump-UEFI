@@ -20,6 +20,6 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 # Tips
 For each moment of time a computer is unpowered the contents of the RAM will degrade rapidly. To mitigate this, I like to short the reset pins on the devices motherboard. This will cause the device to abruptly reboot without interrupting power delivery, which keeps the contents of RAM fresh. These pins can be seen marked with "RESET" in the below image. Their location can vary based on what motherboard you are using. 
 
-![image](https://github.com/user-attachments/assets/feea8481-e67c-47e5-ac1f-fecd5e2d124f)
+![image](1.png)
 
 Another tactic is to physically cool the RAM as much as possible, which can help slow the degradation. 
